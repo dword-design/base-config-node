@@ -40,7 +40,7 @@
     "depcheck-package-name": "^5.0.0",
     "execa": "^9.6.1",
     "fs-extra": "^11.4.0",
-    "globby": "^16.2.2",
+    "globby": "^17.0.0",
     "mkdist": "^2.4.1",
     "typescript": "^5.9.3",
     "vue": "^3.5.40",
